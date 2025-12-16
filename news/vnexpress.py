@@ -13,23 +13,47 @@ class VnExpressCrawler:
         'gia-xang-dau': 3026,
     }
     
+    # Thêm cấu hình cho subdomain khác
+    SUBDOMAIN_CATEGORIES = {
+        'showbiz': {
+            'base_url': 'https://ngoisao.vnexpress.net',
+            'path': '/showbiz/viet-nam'
+        }
+    }
+    
     def __init__(self, category_path="du-lich", output_dir=None):
-        self.base_url = "https://vnexpress.net"
-        self.category_path = category_path
-        
-        # Xác định URL category dựa trên loại chủ đề
-        if category_path in self.TOPIC_IDS:
-            # Chủ đề đặc biệt: sử dụng /chu-de/
-            topic_id = self.TOPIC_IDS[category_path]
-            self.category_url = f"{self.base_url}/chu-de/{category_path}-{topic_id}"
-            print(f"Chủ đề đặc biệt: {self.category_url}")
+        # Kiểm tra xem có phải subdomain category không
+        if category_path in self.SUBDOMAIN_CATEGORIES:
+            config = self.SUBDOMAIN_CATEGORIES[category_path]
+            self.base_url = config['base_url']
+            self.category_path = config['path']
+            self.category_url = self.base_url + self.category_path
+            self.is_subdomain = True
+            print(f"Subdomain category: {self.category_url}")
         else:
-            # Category thông thường
-            self.category_url = f"{self.base_url}/{category_path}"
-            print(f"Category thông thường: {self.category_url}")
+            self.base_url = "https://vnexpress.net"
+            self.category_path = category_path
+            self.is_subdomain = False
+            
+            # Xác định URL category dựa trên loại chủ đề
+            if category_path in self.TOPIC_IDS:
+                # Chủ đề đặc biệt: sử dụng /chu-de/
+                topic_id = self.TOPIC_IDS[category_path]
+                self.category_url = f"{self.base_url}/chu-de/{category_path}-{topic_id}"
+                print(f"Chủ đề đặc biệt: {self.category_url}")
+            else:
+                # Category thông thường
+                self.category_url = f"{self.base_url}/{category_path}"
+                print(f"Category thông thường: {self.category_url}")
         
         # Tự động tạo tên thư mục output dựa trên category
         if output_dir is None:
+            # Sử dụng tên category gốc (key) thay vì path
+            category_name = category_path if not self.is_subdomain else list(self.SUBDOMAIN_CATEGORIES.keys())[
+                list(self.SUBDOMAIN_CATEGORIES.values()).index(self.SUBDOMAIN_CATEGORIES[category_path])
+            ] if category_path in self.SUBDOMAIN_CATEGORIES.values() else category_path
+            
+            # Đơn giản hóa: dùng category_path ban đầu
             output_dir = f"crawl_{category_path.replace('/', '_')}"
         
         self.output_dir = output_dir
@@ -74,7 +98,10 @@ class VnExpressCrawler:
                 url = self.category_url
             else:
                 # Xử lý URL phân trang
-                if self.category_path in self.TOPIC_IDS:
+                if self.is_subdomain:
+                    # Subdomain: thêm -pN vào cuối path
+                    url = f"{self.category_url}-p{page}"
+                elif self.category_path in self.TOPIC_IDS:
                     # Chủ đề đặc biệt: thêm -pN vào cuối
                     topic_id = self.TOPIC_IDS[self.category_path]
                     url = f"{self.base_url}/chu-de/{self.category_path}-{topic_id}-p{page}"
@@ -440,7 +467,13 @@ class VnExpressCrawler:
 
 if __name__ == "__main__":
     
-    CATEGORY = "gia-xang-dau"
+    # Thay đổi CATEGORY ở đây để crawl các chuyên mục khác nhau:
+    # - "du-lich": Du lịch (category thông thường)
+    # - "gia-vang": Giá vàng (chủ đề đặc biệt)
+    # - "gia-xang-dau": Giá xăng dầu (chủ đề đặc biệt)
+    # - "showbiz": Showbiz Việt Nam (subdomain ngoisao.vnexpress.net)
+    
+    CATEGORY = "showbiz"
     
     crawler = VnExpressCrawler(category_path=CATEGORY)
     crawler.run(max_articles=20, max_pages=3)

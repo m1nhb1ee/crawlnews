@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề Thi Cuối Học Kỳ I - Toán 12</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        
+        body {
+            font-family: "Times New Roman", serif;
+            line-height: 1.6;
+            max-width: 21cm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        
+        .page {
+            background: white;
+            padding: 2cm;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 16pt;
+            font-weight: bold;
+            margin: 5px 0;
+            text-transform: uppercase;
+        }
+        
+        .header h2 {
+            font-size: 14pt;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+        
+        .header p {
+            font-size: 11pt;
+            margin: 3px 0;
+        }
+        
+        .section-title {
+            font-weight: bold;
+            font-size: 12pt;
+            margin: 20px 0 10px 0;
+            text-transform: uppercase;
+        }
+        
+        .question {
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+        
+        .question-header {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        
+        .options {
+            margin-left: 20px;
+        }
+        
+        .option {
+            margin: 5px 0;
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+        
+        .table td, .table th {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: center;
+        }
+        
+        .note {
+            font-style: italic;
+            margin: 5px 0;
+        }
+        
+        .download-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14pt;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        
+        .download-btn:hover {
+            background: #45a049;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .page {
+                box-shadow: none;
+                page-break-after: always;
+            }
+            
+            .download-btn {
+                display: none;
+            }
+        }
+        
+        .sub-question {
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 30px;
+            padding-top: 10px;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <button class="download-btn" onclick="window.print()">📥 Tải xuống PDF</button>
+    
+    <div class="page">
+        <div class="header">
+            <h1>ĐỀ THI CUỐI HỌC KỲ I NĂM HỌC 2025 – 2026</h1>
+            <h2>MÔN: TOÁN 12</h2>
+            <p><i>Thời gian làm bài: 90 phút (không kể thời gian phát đề)</i></p>
+            <p><i>Đề thi gồm 4 trang</i></p>
+        </div>
+
+        <div class="section-title">PHẦN I. CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN</div>
+        <p class="note">Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.</p>
+
+        <div class="question">
+            <div class="question-header">Câu 1:</div>
+            <p>Cho hàm số y = f(x) có đạo hàm f'(x) = x²(x - 2)(x + 1)³, ∀x ∈ ℝ. Số điểm cực trị của hàm số đã cho là</p>
+            <div class="options">
+                <div class="option">A. 1</div>
+                <div class="option">B. 2</div>
+                <div class="option">C. 3</div>
+                <div class="option">D. 0</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 2:</div>
+            <p>Cho hàm số y = f(x) liên tục trên đoạn [-2; 3] và có bảng biến thiên như sau:</p>
+            <table class="table" style="width: 60%; margin: 10px auto;">
+                <tr>
+                    <td>x</td>
+                    <td>-2</td>
+                    <td></td>
+                    <td>1</td>
+                    <td></td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>y'</td>
+                    <td></td>
+                    <td>+</td>
+                    <td>0</td>
+                    <td>-</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>y</td>
+                    <td>-1</td>
+                    <td>↗</td>
+                    <td>5</td>
+                    <td>↘</td>
+                    <td>2</td>
+                </tr>
+            </table>
+            <p>Giá trị lớn nhất của hàm số trên đoạn [-2; 3] bằng</p>
+            <div class="options">
+                <div class="option">A. 5</div>
+                <div class="option">B. 2</div>
+                <div class="option">C. -1</div>
+                <div class="option">D. 1</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 3:</div>
+            <p>Đường thẳng nào dưới đây là tiệm cận ngang của đồ thị hàm số y = (3x - 1)/(x + 2)?</p>
+            <div class="options">
+                <div class="option">A. y = 3</div>
+                <div class="option">B. y = -2</div>
+                <div class="option">C. x = -2</div>
+                <div class="option">D. y = 0</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 4:</div>
+            <p>Đồ thị trong hình vẽ dưới đây là của hàm số nào?</p>
+            <p style="text-align: center; font-style: italic;">[Hình vẽ đồ thị hàm số bậc ba có 2 điểm cực trị]</p>
+            <div class="options">
+                <div class="option">A. y = x³ - 3x + 1</div>
+                <div class="option">B. y = -x³ + 3x + 1</div>
+                <div class="option">C. y = x³ + 3x + 1</div>
+                <div class="option">D. y = -x³ - 3x + 1</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 5:</div>
+            <p>Cho hàm số y = x⁴ - 2x². Mệnh đề nào dưới đây đúng?</p>
+            <div class="options">
+                <div class="option">A. Hàm số đồng biến trên khoảng (-∞; 0)</div>
+                <div class="option">B. Hàm số nghịch biến trên khoảng (-1; 0)</div>
+                <div class="option">C. Hàm số đồng biến trên khoảng (0; +∞)</div>
+                <div class="option">D. Hàm số nghịch biến trên khoảng (0; 1)</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 6:</div>
+            <p>Trong không gian Oxyz, cho hai vectơ a⃗ = (2; -1; 3) và b⃗ = (1; 2; -1). Tích vô hướng a⃗·b⃗ bằng</p>
+            <div class="options">
+                <div class="option">A. -3</div>
+                <div class="option">B. 3</div>
+                <div class="option">C. -1</div>
+                <div class="option">D. 1</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 7:</div>
+            <p>Cho hình hộp ABCD.A'B'C'D'. Đẳng thức nào sau đây đúng?</p>
+            <div class="options">
+                <div class="option">A. AC⃗ = AB⃗ + AD⃗ + AA'⃗</div>
+                <div class="option">B. AC'⃗ = AB⃗ + AD⃗ + AA'⃗</div>
+                <div class="option">C. BD⃗ = AB⃗ + AD⃗ + AA'⃗</div>
+                <div class="option">D. CA'⃗ = AB⃗ + AD⃗ + AA'⃗</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 8:</div>
+            <p>Trong không gian Oxyz, cho điểm M(2; -3; 1). Tọa độ hình chiếu vuông góc của điểm M trên mặt phẳng (Oxy) là</p>
+            <div class="options">
+                <div class="option">A. (2; -3; 0)</div>
+                <div class="option">B. (2; 0; 1)</div>
+                <div class="option">C. (0; -3; 1)</div>
+                <div class="option">D. (2; -3; 1)</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 9:</div>
+            <p>Cho tứ diện đều ABCD có cạnh bằng a. Tính AB⃗·AC⃗</p>
+            <div class="options">
+                <div class="option">A. a²/2</div>
+                <div class="option">B. a²√3/2</div>
+                <div class="option">C. a²</div>
+                <div class="option">D. a²√2/2</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="question">
+            <div class="question-header">Câu 10:</div>
+            <p>Bảng sau thống kê điểm kiểm tra môn Toán của 40 học sinh lớp 12A:</p>
+            <table class="table" style="width: 80%; margin: 10px auto;">
+                <tr>
+                    <td>Điểm</td>
+                    <td>[0; 2)</td>
+                    <td>[2; 4)</td>
+                    <td>[4; 6)</td>
+                    <td>[6; 8)</td>
+                    <td>[8; 10)</td>
+                </tr>
+                <tr>
+                    <td>Số học sinh</td>
+                    <td>3</td>
+                    <td>7</td>
+                    <td>15</td>
+                    <td>10</td>
+                    <td>5</td>
+                </tr>
+            </table>
+            <p>Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần mười) là</p>
+            <div class="options">
+                <div class="option">A. 3,2</div>
+                <div class="option">B. 3,5</div>
+                <div class="option">C. 2,8</div>
+                <div class="option">D. 4,0</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 11:</div>
+            <p>Cho mẫu số liệu ghép nhóm về cân nặng (đơn vị: kg) của 50 học sinh như sau:</p>
+            <table class="table" style="width: 80%; margin: 10px auto;">
+                <tr>
+                    <td>Cân nặng</td>
+                    <td>[45; 50)</td>
+                    <td>[50; 55)</td>
+                    <td>[55; 60)</td>
+                    <td>[60; 65)</td>
+                </tr>
+                <tr>
+                    <td>Số học sinh</td>
+                    <td>12</td>
+                    <td>18</td>
+                    <td>15</td>
+                    <td>5</td>
+                </tr>
+            </table>
+            <p>Phương sai của mẫu số liệu trên (làm tròn đến hàng phần mười) là</p>
+            <div class="options">
+                <div class="option">A. 30,5</div>
+                <div class="option">B. 28,3</div>
+                <div class="option">C. 32,1</div>
+                <div class="option">D. 25,8</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 12:</div>
+            <p>Trong không gian Oxyz, cho hai điểm A(1; 2; -3) và B(3; 0; 1). Tọa độ trung điểm I của đoạn thẳng AB là</p>
+            <div class="options">
+                <div class="option">A. (2; 1; -1)</div>
+                <div class="option">B. (4; 2; -2)</div>
+                <div class="option">C. (2; 2; -2)</div>
+                <div class="option">D. (1; 1; -1)</div>
+            </div>
+        </div>
+
+        <div class="section-title">PHẦN II: CÂU TRẮC NGHIỆM ĐÚNG SAI</div>
+        <p class="note">Thí sinh trả lời câu hỏi. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.</p>
+
+        <div class="question">
+            <div class="question-header">Câu 1:</div>
+            <p>Cho hàm số y = x³ - 3x² + 2 có đồ thị (C).</p>
+            <div class="sub-question">a) Hàm số có hai điểm cực trị.</div>
+            <div class="sub-question">b) Giá trị cực đại của hàm số bằng 2.</div>
+            <div class="sub-question">c) Hàm số đồng biến trên khoảng (2; +∞).</div>
+            <div class="sub-question">d) Khoảng cách giữa hai điểm cực trị của đồ thị hàm số bằng 2√5.</div>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 2:</div>
+            <p>Trong không gian Oxyz, cho ba điểm A(1; 0; 2), B(-1; 2; 3), C(2; 1; 0).</p>
+            <div class="sub-question">a) Tọa độ vectơ AB⃗ = (-2; 2; 1).</div>
+            <div class="sub-question">b) Độ dài đoạn thẳng AB bằng 3.</div>
+            <div class="sub-question">c) Tọa độ trọng tâm G của tam giác ABC là G(2/3; 1; 5/3).</div>
+            <div class="sub-question">d) Tam giác ABC vuông tại A.</div>
+        </div>
+
+        <div class="section-title">PHẦN III. CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN</div>
+        <p class="note">Thí sinh trả lời từ câu 1 đến câu 4.</p>
+
+        <div class="question">
+            <div class="question-header">Câu 1:</div>
+            <p>Cho hàm số y = (x² - x + 3)/(x - 1). Tính khoảng cách từ điểm M(2; 3) đến đường tiệm cận xiên của đồ thị hàm số (làm tròn đến hàng phần mười).</p>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 2:</div>
+            <p>Cho hình lập phương ABCD.A'B'C'D' có cạnh bằng a. Gọi M, N lần lượt là trung điểm của AB và CD. Tính MN⃗·AC'⃗ (kết quả theo a²).</p>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 3:</div>
+            <p>Một công ty sản xuất sản phẩm với chi phí sản xuất x sản phẩm là C(x) = 0,2x² + 50x + 1000 (nghìn đồng). Giá bán mỗi sản phẩm là 150 nghìn đồng. Hỏi công ty cần sản xuất và bán bao nhiêu sản phẩm để đạt lợi nhuận tối đa?</p>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 4:</div>
+            <p>Trong không gian Oxyz, cho hình chóp tứ giác đều S.ABCD có cạnh đáy bằng 4, cạnh bên bằng 2√5 và O là tâm của đáy. Biết S thuộc tia Oz. Gọi I(a; b; c) là tâm mặt cầu ngoại tiếp hình chóp. Tính a + b + c.</p>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="section-title">PHẦN IV. TỰ LUẬN</div>
+
+        <div class="question">
+            <div class="question-header">Câu 1: (0,75 điểm)</div>
+            <p>Một doanh nghiệp kinh doanh xe máy ước tính rằng chi phí để sản xuất x chiếc xe mỗi tháng là C(x) = x³ - 60x² + 1500x + 200000 (nghìn đồng), với 0 ≤ x ≤ 100. Mỗi chiếc xe được bán với giá 2000 nghìn đồng. Hỏi doanh nghiệp cần sản xuất bao nhiêu chiếc xe mỗi tháng để lợi nhuận đạt giá trị lớn nhất?</p>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 2: (1,0 điểm)</div>
+            <p>Bảng dưới đây thống kê thời gian (phút) hoàn thành bài kiểm tra của 50 học sinh:</p>
+            <table class="table" style="width: 80%; margin: 10px auto;">
+                <tr>
+                    <td>Thời gian</td>
+                    <td>[10; 15)</td>
+                    <td>[15; 20)</td>
+                    <td>[20; 25)</td>
+                    <td>[25; 30)</td>
+                    <td>[30; 35)</td>
+                </tr>
+                <tr>
+                    <td>Số học sinh</td>
+                    <td>5</td>
+                    <td>12</td>
+                    <td>18</td>
+                    <td>10</td>
+                    <td>5</td>
+                </tr>
+            </table>
+            <p>a) Tính số trung bình và phương sai của mẫu số liệu trên (làm tròn đến hàng phần mười).</p>
+            <p>b) Tính khoảng tứ phân vị của mẫu số liệu (làm tròn đến hàng phần mười).</p>
+        </div>
+
+        <div class="question">
+            <div class="question-header">Câu 3: (1,25 điểm)</div>
+            <p>Trong không gian Oxyz, cho bốn điểm A(2; 1; 3), B(0; 2; -1), C(1; 0; 4), D(-1; 3; 2).</p>
+            <p>a) Chứng minh rằng bốn điểm A, B, C, D không đồng phẳng.</p>
+            <p>b) Tìm tọa độ điểm M thuộc mặt phẳng (Oxy) sao cho |MA⃗ + MB⃗ + MC⃗ + MD⃗| đạt giá trị nhỏ nhất.</p>
+        </div>
+
+        <div class="footer">
+            ---------- HẾT ----------
+            <p style="font-weight: normal; margin-top: 10px;">Thí sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.</p>
+        </div>
+    </div>
+
+    <script>
+        // Thêm chức năng in ấn khi nhấn Ctrl+P
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.key === 'p') {
+                e.preventDefault();
+                window.print();
+            }
+        });
+    </script>
+</body>
+</html>
